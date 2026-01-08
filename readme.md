@@ -1,0 +1,1 @@
+ python3 find_domains.py -d nav -s g -e d
