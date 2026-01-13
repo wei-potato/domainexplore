@@ -1,0 +1,90 @@
+查询日志 - 2026-01-11 12:03:37
+====================================================================================================
+
+--- 开始查询 48 个域名 ---
+[12:03:41] netmantics.ai                            | 域名不存在           | 失败 | 原域名: 2024-07-26
+[12:03:41] nos.ai                                   | 2017-12-15      | 不符合 | 原域名: 2022-12-28
+[12:03:42] nucleustechnologies.ai                   | 域名不存在           | 失败 | 原域名: 2004-07-31
+[12:03:42] nine-star-7oyi0fyl8-zero-ai-agents.ai    | 域名不存在           | 失败 | 原域名: HTTP 400
+[12:03:42] newbritainsidingcontractors.ai           | 域名不存在           | 失败 | 原域名: 2024-08-13
+[12:03:42] nanobananas.ai                           | 2025-08-28      | 符合 | 原域名: 2025-08-28
+[12:03:47] nine-star-gdlvj0a96-zero-ai-agents.ai    | 域名不存在           | 失败 | 原域名: HTTP 400
+[12:03:47] nationwidedisabilityrepresentatives.ai   | 域名不存在           | 失败 | 原域名: 2016-10-24
+[12:03:47] ninthsystemsagents.ai                    | 域名不存在           | 失败 | 原域名: 2025-10-27
+[12:03:48] nios.ai                                  | 2025-05-31      | 不符合 | 原域名: 2025-02-03
+[12:03:49] nanobananas.ai                           | 2025-08-28      | 符合 | 原域名: 2025-08-28
+[12:03:51] nxtmotors.ai                             | 域名不存在           | 失败 | 原域名: 2023-08-06
+[12:03:53] nutrichfoods.ai                          | 域名不存在           | 失败 | 原域名: 2011-10-25
+[12:03:53] nmtservices.ai                           | 域名不存在           | 失败 | 原域名: 域名不存在
+[12:03:54] nsfwgamers.ai                            | 域名不存在           | 失败 | 原域名: 2025-08-19
+[12:03:56] nano-bananas.ai                          | 2025-11-20      | 不符合 | 原域名: 2025-09-01
+[12:04:00] nextdocs.ai                              | 2024-07-14      | 不符合 | 原域名: 连接失败
+[12:04:00] nodocs.ai                                | 2025-09-05      | 符合 | 原域名: 连接失败
+[12:04:00] nytcrosswordclues.ai                     | 域名不存在           | 失败 | 原域名: 2025-09-13
+[12:04:01] novaexpress.ai                           | 2024-09-15      | 不符合 | 原域名: 2024-09-15
+[12:04:05] newyorkappdevs.ai                        | 域名不存在           | 失败 | 原域名: 2025-04-25
+[12:04:09] njmotors.ai                              | 域名不存在           | 失败 | 原域名: 域名不存在
+[12:04:13] netus.ai                                 | 2023-01-29      | 不符合 | 原域名: 2023-01-29
+[12:04:21] naildesigns.ai                           | 2024-05-16      | 不符合 | 原域名: 2002-10-04
+[12:04:30] navicoads.ai                             | 域名不存在           | 失败 | 原域名: 2004-12-23
+[12:04:30] nursingassignmentwriters.ai              | 域名不存在           | 失败 | 原域名: 2019-11-08
+[12:04:31] newspicks.ai                             | 域名不存在           | 失败 | 原域名: 2004-09-07
+[12:04:32] ntctennis.ai                             | 域名不存在           | 失败 | 原域名: 2021-05-24
+[12:04:32] nextfreeads.ai                           | 域名不存在           | 失败 | 原域名: 2018-11-25
+[12:04:33] nanobananaprompts.ai                     | 2025-11-22      | 不符合 | 原域名: 2025-09-04
+[12:04:33] norfolkcountyjobs.ai                     | 域名不存在           | 失败 | 原域名: 2025-06-15
+[12:04:34] nettrackers.ai                           | 域名不存在           | 失败 | 原域名: 2001-03-21
+[12:04:34] nsfwcoders.ai                            | 域名不存在           | 失败 | 原域名: 2025-09-17
+[12:04:35] networkkings.ai                          | 域名不存在           | 失败 | 原域名: 2013-10-20
+[12:04:35] nine-star-gdlvj0a96-zero-ai-agents.ai    | 域名不存在           | 失败 | 原域名: HTTP 400
+[12:04:35] nanobananas.ai                           | 2025-08-28      | 符合 | 原域名: 2025-08-28
+[12:04:36] nanobanana-ps.ai                         | 域名不存在           | 失败 | 原域名: 2025-11-04
+[12:04:36] nexotts.ai                               | 域名不存在           | 失败 | 原域名: 2025-07-06
+[12:04:36] nine-star-7oyi0fyl8-zero-ai-agents.ai    | 域名不存在           | 失败 | 原域名: HTTP 400
+[12:04:37] netus.ai                                 | 2023-01-29      | 不符合 | 原域名: 2023-01-29
+[12:04:37] networkbulls.ai                          | 域名不存在           | 失败 | 原域名: 2009-12-04
+[12:04:39] niceescorts.ai                           | 域名不存在           | 失败 | 原域名: 2014-02-21
+[12:04:40] ncnews.ai                                | 域名不存在           | 失败 | 原域名: 连接失败
+[12:04:40] nutrichcorngrits.ai                      | 域名不存在           | 失败 | 原域名: 2021-02-19
+[12:04:41] newbananaprompts.ai                      | 域名不存在           | 失败 | 原域名: 2025-12-16
+[12:04:43] nathanlegakis.ai                         | 域名不存在           | 失败 | 原域名: 2025-12-22
+[12:04:46] newassignmenthelpaus.ai                  | 域名不存在           | 失败 | 原域名: 2025-10-30
+[12:04:53] nodocs.ai                                | 2025-09-05      | 符合 | 原域名: 连接失败
+
+--- 查询完成 - 耗时 75.8秒 ---
+
+--- 重试 34 个失败域名 ---
+[12:04:53] nine-star-7oyi0fyl8-zero-ai-agents.ai    | 域名不存在           | 重试失败
+[12:04:53] nine-star-gdlvj0a96-zero-ai-agents.ai    | 域名不存在           | 重试失败
+[12:04:53] newbritainsidingcontractors.ai           | 域名不存在           | 重试失败
+[12:04:54] nursingassignmentwriters.ai              | 域名不存在           | 重试失败
+[12:04:54] njmotors.ai                              | 域名不存在           | 重试失败
+[12:04:54] nucleustechnologies.ai                   | 域名不存在           | 重试失败
+[12:04:54] nutrichfoods.ai                          | 域名不存在           | 重试失败
+[12:04:54] ninthsystemsagents.ai                    | 域名不存在           | 重试失败
+[12:04:54] nytcrosswordclues.ai                     | 域名不存在           | 重试失败
+[12:04:54] norfolkcountyjobs.ai                     | 域名不存在           | 重试失败
+[12:04:54] newyorkappdevs.ai                        | 域名不存在           | 重试失败
+[12:04:54] ncnews.ai                                | 域名不存在           | 重试失败
+[12:04:54] niceescorts.ai                           | 域名不存在           | 重试失败
+[12:04:55] nutrichcorngrits.ai                      | 域名不存在           | 重试失败
+[12:04:55] nxtmotors.ai                             | 域名不存在           | 重试失败
+[12:04:55] ntctennis.ai                             | 域名不存在           | 重试失败
+[12:04:55] navicoads.ai                             | 域名不存在           | 重试失败
+[12:04:55] nettrackers.ai                           | 域名不存在           | 重试失败
+[12:04:55] nsfwgamers.ai                            | 域名不存在           | 重试失败
+[12:04:55] nanobanana-ps.ai                         | 域名不存在           | 重试失败
+[12:04:55] nmtservices.ai                           | 域名不存在           | 重试失败
+[12:04:55] nextfreeads.ai                           | 域名不存在           | 重试失败
+[12:04:55] newassignmenthelpaus.ai                  | 域名不存在           | 重试失败
+[12:04:55] networkbulls.ai                          | 域名不存在           | 重试失败
+[12:04:55] netmantics.ai                            | 域名不存在           | 重试失败
+[12:04:55] newspicks.ai                             | 域名不存在           | 重试失败
+[12:04:56] nathanlegakis.ai                         | 域名不存在           | 重试失败
+[12:04:56] nationwidedisabilityrepresentatives.ai   | 域名不存在           | 重试失败
+[12:04:56] nsfwcoders.ai                            | 域名不存在           | 重试失败
+[12:04:56] nine-star-gdlvj0a96-zero-ai-agents.ai    | 域名不存在           | 重试失败
+[12:04:56] nine-star-7oyi0fyl8-zero-ai-agents.ai    | 域名不存在           | 重试失败
+[12:04:56] networkkings.ai                          | 域名不存在           | 重试失败
+[12:04:57] nexotts.ai                               | 域名不存在           | 重试失败
+[12:05:08] newbananaprompts.ai                      | 域名不存在           | 重试失败

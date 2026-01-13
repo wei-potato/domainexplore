@@ -1,0 +1,222 @@
+查询日志 - 2026-01-11 14:30:42
+====================================================================================================
+
+--- 开始查询 129 个域名 ---
+[14:30:44] officefullofmonkeys.org                  | 域名不存在           | 失败 | 原域名: 2024-01-27
+[14:30:45] okkslides.org                            | 域名不存在           | 失败 | 原域名: 2025-07-04
+[14:30:45] oddcircles.org                           | 域名不存在           | 失败 | 原域名: 2022-09-21
+[14:30:46] ohmyimages.org                           | 域名不存在           | 失败 | 原域名: 2025-09-24
+[14:30:46] outerbounds.org                          | 2021-03-30      | 不符合 | 原域名: 2002-02-27
+[14:30:46] onlineresumewritingservices.org          | 域名不存在           | 失败 | 原域名: 2024-12-16
+[14:30:46] oasis.org                                | 1995-07-30      | 不符合 | 原域名: 1998-07-12
+[14:30:46] opensynaps.org                           | 域名不存在           | 失败 | 原域名: 2019-04-27
+[14:30:47] organizations.org                        | 1997-10-11      | 不符合 | 原域名: 2021-10-22
+[14:30:47] odys.org                                 | 2000-05-25      | 不符合 | 原域名: 2019-03-10
+[14:30:48] opensass.org                             | 2024-11-09      | 不符合 | 原域名: 2024-11-09
+[14:30:48] opengraphexamples.org                    | 域名不存在           | 失败 | 原域名: 2023-01-13
+[14:30:48] onesis.org                               | 2004-09-22      | 不符合 | 原域名: 2004-09-22
+[14:30:49] ones.org                                 | 2001-10-21      | 不符合 | 原域名: 1998-02-20
+[14:30:49] openlms.org                              | 2008-12-10      | 不符合 | 原域名: 2005-10-14
+[14:30:50] octocomics.org                           | 域名不存在           | 失败 | 原域名: 2024-08-05
+[14:30:50] ojos.org                                 | 2002-09-08      | 不符合 | 原域名: 2021-03-17
+[14:30:51] outsystems.org                           | 2009-06-15      | 不符合 | 原域名: 1999-11-28
+[14:30:51] oceanfrogs.org                           | 域名不存在           | 失败 | 原域名: 2015-06-23
+[14:30:52] offidocs.org                             | 域名不存在           | 失败 | 原域名: 2016-08-15
+[14:30:52] openavproductions.org                    | 域名不存在           | 失败 | 原域名: 2012-07-31
+[14:30:54] opensaas.org                             | 2020-09-21      | 不符合 | 原域名: 域名不存在
+[14:30:54] opengapps.org                            | 2015-06-27      | 不符合 | 原域名: 2015-06-27
+[14:30:55] opensignlabs.org                         | 域名不存在           | 失败 | 原域名: 2023-10-02
+[14:30:55] opensrs.org                              | 1999-04-19      | 不符合 | 原域名: 1999-04-15
+[14:30:55] ocanvas.org                              | 2010-09-20      | 不符合 | 原域名: 2010-09-20
+[14:30:55] opensupports.org                         | 域名不存在           | 失败 | 原域名: 2011-11-27
+[14:30:56] omegahms.org                             | 2023-05-31      | 不符合 | 原域名: 2003-09-10
+[14:30:56] onlyfarms.org                            | 2023-08-18      | 不符合 | 原域名: 域名不存在
+[14:30:57] openbeautyfacts.org                      | 2012-12-17      | 不符合 | 原域名: 2012-12-17
+[14:30:58] omeglesites.org                          | 域名不存在           | 失败 | 原域名: 2014-12-19
+[14:30:59] orchidlifesciences.org                   | 域名不存在           | 失败 | 原域名: 2017-04-08
+[14:31:00] olympianmotors.org                       | 域名不存在           | 失败 | 原域名: 2021-04-15
+[14:31:00] oldgeefus.org                            | 域名不存在           | 失败 | 原域名: 2023-02-14
+[14:31:01] orlandotreeandlandscapingpros.org        | 域名不存在           | 失败 | 原域名: 2025-02-01
+[14:31:02] oyelabs.org                              | 域名不存在           | 失败 | 原域名: 2019-05-02
+[14:31:02] opris.org                                | 域名不存在           | 失败 | 原域名: 2022-03-28
+[14:31:04] ozremovalists.org                        | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:06] onlyvillas.org                           | 域名不存在           | 失败 | 原域名: 2024-03-26
+[14:31:07] ootyvistas.org                           | 域名不存在           | 失败 | 原域名: 2025-04-24
+[14:31:09] o4s.org                                  | 2021-07-16      | 不符合 | 原域名: 连接失败
+[14:31:10] onlinepoojaservices.org                  | 域名不存在           | 失败 | 原域名: 2024-12-29
+[14:31:11] ocwellnessphysicians.org                 | 域名不存在           | 失败 | 原域名: 2013-10-09
+[14:31:11] ormsystems.org                           | 域名不存在           | 失败 | 原域名: 2016-10-03
+[14:31:11] oxfordscholars.org                       | 2023-03-16      | 不符合 | 原域名: 2023-03-16
+[14:31:11] orderedbytes.org                         | 域名不存在           | 失败 | 原域名: 2005-04-04
+[14:31:12] ontoris.org                              | 域名不存在           | 失败 | 原域名: 2024-01-09
+[14:31:12] optimus.org                              | 2003-07-23      | 不符合 | 原域名: 2020-10-20
+[14:31:13] oakdevelopments.org                      | 域名不存在           | 失败 | 原域名: 2023-01-16
+[14:31:13] ojhealings.org                           | 域名不存在           | 失败 | 原域名: 2023-02-22
+[14:31:13] outfitideas.org                          | 2025-09-10      | 不符合 | 原域名: 连接失败
+[14:31:13] onnbikes.org                             | 域名不存在           | 失败 | 原域名: 2015-12-09
+[14:31:14] octopus.org                              | 1997-06-14      | 不符合 | 原域名: 域名不存在
+[14:31:14] ozremovalists.org                        | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:15] outrightsystems.org                      | 2018-08-06      | 不符合 | 原域名: 2018-08-06
+[14:31:15] onlineclasstakers.org                    | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:16] onlinefrenchclasses.org                  | 域名不存在           | 失败 | 原域名: 2024-01-29
+[14:31:16] onestepcustomboxes.org                   | 域名不存在           | 失败 | 原域名: 2023-06-11
+[14:31:16] onefortyfilms.org                        | 域名不存在           | 失败 | 原域名: 2021-03-23
+[14:31:16] openhunts.org                            | 域名不存在           | 失败 | 原域名: 2025-06-16
+[14:31:17] onlinevgames.org                         | 域名不存在           | 失败 | 原域名: 2024-10-18
+[14:31:17] onlinetetris.org                         | 2025-03-18      | 符合 | 原域名: 2025-03-18
+[14:31:17] osacholidayhomes.org                     | 域名不存在           | 失败 | 原域名: 2024-06-05
+[14:31:17] onpointtgs.org                           | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:18] ozsportspicks.org                        | 域名不存在           | 失败 | 原域名: 2025-03-12
+[14:31:18] outbooks.org                             | 2022-06-15      | 不符合 | 原域名: 2018-01-13
+[14:31:18] ocnjrooms.org                            | 域名不存在           | 失败 | 原域名: 2014-10-10
+[14:31:19] opustools.org                            | 域名不存在           | 失败 | 原域名: 2025-07-31
+[14:31:20] orrellbathrooms.org                      | 域名不存在           | 失败 | 原域名: 2024-12-18
+[14:31:20] ooakstones.org                           | 域名不存在           | 失败 | 原域名: 2018-10-18
+[14:31:20] owgens.org                               | 域名不存在           | 失败 | 原域名: 2022-12-20
+[14:31:21] outpostings.org                          | 域名不存在           | 失败 | 原域名: 2013-08-02
+[14:31:22] ozagames.org                             | 域名不存在           | 失败 | 原域名: 2025-10-10
+[14:31:22] oceangatetours.org                       | 域名不存在           | 失败 | 原域名: 2023-09-03
+[14:31:23] odooblogs.org                            | 域名不存在           | 失败 | 原域名: 2017-11-23
+[14:31:23] onezotexas.org                           | 域名不存在           | 失败 | 原域名: 2022-02-05
+[14:31:23] ointtowingservices.org                   | 域名不存在           | 失败 | 原域名: 2024-09-11
+[14:31:24] osplabs.org                              | 域名不存在           | 失败 | 原域名: 2013-11-23
+[14:31:25] oberoirealtys.org                        | 域名不存在           | 失败 | 原域名: 2023-11-18
+[14:31:25] otmmedsupplies.org                       | 域名不存在           | 失败 | 原域名: 2024-12-05
+[14:31:26] onlinehomeessentials.org                 | 域名不存在           | 失败 | 原域名: 2024-02-27
+[14:31:26] onfiremissions.org                       | 2020-01-10      | 不符合 | 原域名: 2020-01-08
+[14:31:27] omnirises.org                            | 域名不存在           | 失败 | 原域名: 2025-05-12
+[14:31:27] owensbrothersrvparkandcampgrounds.org    | 域名不存在           | 失败 | 原域名: 2024-04-02
+[14:31:28] onfire-missions.org                      | 域名不存在           | 失败 | 原域名: 2020-01-02
+[14:31:28] otroskinogometnidres.org                 | 域名不存在           | 失败 | 原域名: 2023-10-06
+[14:31:29] oneplanevents.org                        | 2019-01-09      | 不符合 | 原域名: 2018-11-27
+[14:31:30] officialspiderus.org                     | 域名不存在           | 失败 | 原域名: 2024-10-23
+[14:31:30] onealexanews.org                         | 域名不存在           | 失败 | 原域名: 2022-10-10
+[14:31:30] ohioscholasticchess.org                  | 2008-10-01      | 不符合 | 原域名: 2008-10-01
+[14:31:31] ois.org                                  | 1995-09-22      | 不符合 | 原域名: 域名不存在
+[14:31:31] onlineclasstutors.org                    | 2013-01-26      | 不符合 | 原域名: 2013-01-26
+[14:31:32] opus.org                                 | 2002-07-11      | 不符合 | 原域名: 2021-09-12
+[14:31:32] oakygames.org                            | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:33] ourbus.org                               | 2024-03-05      | 不符合 | 原域名: 2004-03-19
+[14:31:33] otherworlders.org                        | 2007-03-15      | 不符合 | 原域名: 2023-07-11
+[14:31:33] octobercms.org                           | 域名不存在           | 失败 | 原域名: 2013-08-12
+[14:31:33] ogrepairs.org                            | 域名不存在           | 失败 | 原域名: 2025-01-11
+[14:31:34] officialtrapstars.org                    | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:36] outreachwarriors.org                     | 2024-10-13      | 不符合 | 原域名: 2019-10-07
+[14:31:37] okclinics.org                            | 域名不存在           | 失败 | 原域名: 2021-08-10
+[14:31:37] oakleysunglassesoks.org                  | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:38] opus.org                                 | 2002-07-11      | 不符合 | 原域名: 2021-09-12
+[14:31:39] orangecachiropractors.org                | 域名不存在           | 失败 | 原域名: 2014-03-04
+[14:31:39] officesexperts.org                       | 域名不存在           | 失败 | 原域名: 2025-04-21
+[14:31:39] officesdetails.org                       | 域名不存在           | 失败 | 原域名: 2025-08-28
+[14:31:39] online-cassinos.org                      | 域名不存在           | 失败 | 原域名: 2023-01-10
+[14:31:39] opensaas.org                             | 2020-09-21      | 不符合 | 原域名: 域名不存在
+[14:31:40] officialvloneclothes.org                 | 域名不存在           | 失败 | 原域名: 域名不存在
+[14:31:41] omansafaritours.org                      | 域名不存在           | 失败 | 原域名: 2016-11-28
+[14:31:41] offbeatbusiness.org                      | 域名不存在           | 失败 | 原域名: 2014-06-18
+[14:31:41] occultus.org                             | 2025-07-15      | 不符合 | 原域名: 2023-11-19
+[14:31:42] openknowledgemaps.org                    | 2014-11-06      | 不符合 | 原域名: 2014-11-06
+[14:31:42] octopus.org                              | 1997-06-14      | 不符合 | 原域名: 域名不存在
+[14:31:42] ohmyimages.org                           | 域名不存在           | 失败 | 原域名: 2025-09-24
+[14:31:42] ods.org                                  | 1998-12-07      | 不符合 | 原域名: 2017-12-15
+[14:31:43] officechairs.org                         | 2004-01-23      | 不符合 | 原域名: 域名不存在
+[14:31:43] okkslides.org                            | 域名不存在           | 失败 | 原域名: 2025-07-04
+[14:31:44] origins.org                              | 1996-05-30      | 不符合 | 原域名: 2024-05-02
+[14:31:44] octocomics.org                           | 域名不存在           | 失败 | 原域名: 2024-08-05
+[14:31:44] orbitpages.org                           | 域名不存在           | 失败 | 原域名: 2020-06-22
+[14:31:44] opensynaps.org                           | 域名不存在           | 失败 | 原域名: 2019-04-27
+[14:31:44] osmos.org                                | 2003-09-19      | 不符合 | 原域名: 2023-06-26
+[14:31:46] ontariosystems.org                       | 2005-09-15      | 不符合 | 原域名: 1997-09-04
+[14:31:46] onlycoms.org                             | 域名不存在           | 失败 | 原域名: 2023-03-02
+[14:31:46] oneconnectsolutions.org                  | 域名不存在           | 失败 | 原域名: 2015-10-13
+[14:31:47] ozgames.org                              | 域名不存在           | 失败 | 原域名: 连接失败
+[14:32:01] omnijobs.org                             | 域名不存在           | 失败 | 原域名: 连接失败
+[14:32:02] ottowrites.org                           | 域名不存在           | 失败 | 原域名: 连接失败
+
+--- 查询完成 - 耗时 80.6秒 ---
+
+--- 重试 85 个失败域名 ---
+[14:32:03] opengraphexamples.org                    | 域名不存在           | 重试失败
+[14:32:03] okkslides.org                            | 域名不存在           | 重试失败
+[14:32:03] ohmyimages.org                           | 域名不存在           | 重试失败
+[14:32:03] opensynaps.org                           | 域名不存在           | 重试失败
+[14:32:03] officefullofmonkeys.org                  | 域名不存在           | 重试失败
+[14:32:03] octocomics.org                           | 域名不存在           | 重试失败
+[14:32:03] orderedbytes.org                         | 域名不存在           | 重试失败
+[14:32:03] offidocs.org                             | 域名不存在           | 重试失败
+[14:32:03] olympianmotors.org                       | 域名不存在           | 重试失败
+[14:32:04] omeglesites.org                          | 域名不存在           | 重试失败
+[14:32:04] onlineresumewritingservices.org          | 域名不存在           | 重试失败
+[14:32:04] oceanfrogs.org                           | 域名不存在           | 重试失败
+[14:32:04] oldgeefus.org                            | 域名不存在           | 重试失败
+[14:32:04] orchidlifesciences.org                   | 域名不存在           | 重试失败
+[14:32:04] openavproductions.org                    | 域名不存在           | 重试失败
+[14:32:04] oyelabs.org                              | 域名不存在           | 重试失败
+[14:32:04] onlinepoojaservices.org                  | 域名不存在           | 重试失败
+[14:32:04] orlandotreeandlandscapingpros.org        | 域名不存在           | 重试失败
+[14:32:04] oddcircles.org                           | 域名不存在           | 重试失败
+[14:32:04] ocwellnessphysicians.org                 | 域名不存在           | 重试失败
+[14:32:04] opris.org                                | 域名不存在           | 重试失败
+[14:32:04] onlyvillas.org                           | 域名不存在           | 重试失败
+[14:32:05] oakdevelopments.org                      | 域名不存在           | 重试失败
+[14:32:05] onefortyfilms.org                        | 域名不存在           | 重试失败
+[14:32:05] ootyvistas.org                           | 域名不存在           | 重试失败
+[14:32:05] ojhealings.org                           | 域名不存在           | 重试失败
+[14:32:05] ormsystems.org                           | 域名不存在           | 重试失败
+[14:32:05] onlineclasstakers.org                    | 域名不存在           | 重试失败
+[14:32:05] onlinefrenchclasses.org                  | 域名不存在           | 重试失败
+[14:32:06] openhunts.org                            | 域名不存在           | 重试失败
+[14:32:06] ozsportspicks.org                        | 域名不存在           | 重试失败
+[14:32:06] opensignlabs.org                         | 域名不存在           | 重试失败
+[14:32:06] onlinevgames.org                         | 域名不存在           | 重试失败
+[14:32:06] ozremovalists.org                        | 域名不存在           | 重试失败
+[14:32:06] owgens.org                               | 域名不存在           | 重试失败
+[14:32:07] osacholidayhomes.org                     | 域名不存在           | 重试失败
+[14:32:07] ocnjrooms.org                            | 域名不存在           | 重试失败
+[14:32:07] osplabs.org                              | 域名不存在           | 重试失败
+[14:32:07] ontoris.org                              | 域名不存在           | 重试失败
+[14:32:07] oceangatetours.org                       | 域名不存在           | 重试失败
+[14:32:07] onpointtgs.org                           | 域名不存在           | 重试失败
+[14:32:07] opustools.org                            | 域名不存在           | 重试失败
+[14:32:07] ozremovalists.org                        | 域名不存在           | 重试失败
+[14:32:08] ointtowingservices.org                   | 域名不存在           | 重试失败
+[14:32:08] ooakstones.org                           | 域名不存在           | 重试失败
+[14:32:08] opensupports.org                         | 域名不存在           | 重试失败
+[14:32:09] online-cassinos.org                      | 域名不存在           | 重试失败
+[14:32:09] onnbikes.org                             | 域名不存在           | 重试失败
+[14:32:12] onestepcustomboxes.org                   | 域名不存在           | 重试失败
+[14:32:18] otmmedsupplies.org                       | 域名不存在           | 重试失败
+[14:32:19] onfire-missions.org                      | 域名不存在           | 重试失败
+[14:32:19] outpostings.org                          | 域名不存在           | 重试失败
+[14:32:19] ozagames.org                             | 域名不存在           | 重试失败
+[14:32:19] omnirises.org                            | 域名不存在           | 重试失败
+[14:32:19] otroskinogometnidres.org                 | 域名不存在           | 重试失败
+[14:32:19] onlinehomeessentials.org                 | 域名不存在           | 重试失败
+[14:32:19] onealexanews.org                         | 域名不存在           | 重试失败
+[14:32:19] owensbrothersrvparkandcampgrounds.org    | 域名不存在           | 重试失败
+[14:32:19] oakygames.org                            | 域名不存在           | 重试失败
+[14:32:19] oberoirealtys.org                        | 域名不存在           | 重试失败
+[14:32:19] odooblogs.org                            | 域名不存在           | 重试失败
+[14:32:20] ogrepairs.org                            | 域名不存在           | 重试失败
+[14:32:20] oakleysunglassesoks.org                  | 域名不存在           | 重试失败
+[14:32:20] ozgames.org                              | 域名不存在           | 重试失败
+[14:32:20] offbeatbusiness.org                      | 域名不存在           | 重试失败
+[14:32:20] octobercms.org                           | 域名不存在           | 重试失败
+[14:32:20] orrellbathrooms.org                      | 域名不存在           | 重试失败
+[14:32:20] officialtrapstars.org                    | 域名不存在           | 重试失败
+[14:32:20] officesdetails.org                       | 域名不存在           | 重试失败
+[14:32:20] orangecachiropractors.org                | 域名不存在           | 重试失败
+[14:32:20] officialvloneclothes.org                 | 域名不存在           | 重试失败
+[14:32:20] okclinics.org                            | 域名不存在           | 重试失败
+[14:32:20] ohmyimages.org                           | 域名不存在           | 重试失败
+[14:32:20] opensynaps.org                           | 域名不存在           | 重试失败
+[14:32:20] onezotexas.org                           | 域名不存在           | 重试失败
+[14:32:20] officesexperts.org                       | 域名不存在           | 重试失败
+[14:32:20] omansafaritours.org                      | 域名不存在           | 重试失败
+[14:32:21] octocomics.org                           | 域名不存在           | 重试失败
+[14:32:21] oneconnectsolutions.org                  | 域名不存在           | 重试失败
+[14:32:21] ottowrites.org                           | 域名不存在           | 重试失败
+[14:32:21] orbitpages.org                           | 域名不存在           | 重试失败
+[14:32:21] omnijobs.org                             | 域名不存在           | 重试失败
+[14:32:21] okkslides.org                            | 域名不存在           | 重试失败
+[14:32:21] onlycoms.org                             | 域名不存在           | 重试失败
+[14:32:22] officialspiderus.org                     | 域名不存在           | 重试失败

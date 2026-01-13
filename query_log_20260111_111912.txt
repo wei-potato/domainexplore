@@ -1,0 +1,488 @@
+查询日志 - 2026-01-11 11:19:12
+====================================================================================================
+
+--- 开始查询 240 个域名 ---
+[11:19:14] binance.im                               | 域名不存在           | 失败 | 原域名: 2017-04-01
+[11:19:14] buenote.im                               | 域名不存在           | 失败 | 原域名: 2018-12-30
+[11:19:16] bosku777game.im                          | 域名不存在           | 失败 | 原域名: 2025-05-19
+[11:19:16] batiksingapore.im                        | 域名不存在           | 失败 | 原域名: 2024-11-14
+[11:19:17] bisibyte.im                              | 域名不存在           | 失败 | 原域名: 2023-02-10
+[11:19:18] biocube.im                               | 域名不存在           | 失败 | 原域名: 2019-03-08
+[11:19:21] boilercode.im                            | 域名不存在           | 失败 | 原域名: 2023-10-11
+[11:19:22] bibliaonline.im                          | 域名不存在           | 失败 | 原域名: 1999-03-13
+[11:19:22] behave.im                                | 域名不存在           | 失败 | 原域名: 2014-08-25
+[11:19:22] bootstrapmade.im                         | 域名不存在           | 失败 | 原域名: 2013-08-29
+[11:19:23] bestcase.im                              | 域名不存在           | 失败 | 原域名: 2023-01-07
+[11:19:23] buymeacoffee.im                          | 域名不存在           | 失败 | 原域名: 2015-02-06
+[11:19:24] booktranslate.im                         | 域名不存在           | 失败 | 原域名: 2025-05-12
+[11:19:25] bestproappliance.im                      | 连接失败            | 失败 | 原域名: 2023-08-03
+[11:19:25] browser-use.im                           | 域名不存在           | 失败 | 原域名: 2024-11-11
+[11:19:25] bridge.im                                | 域名不存在           | 失败 | 原域名: 2018-03-09
+[11:19:25] blaze.im                                 | 域名不存在           | 失败 | 原域名: 2025-04-24
+[11:19:25] blaze.im                                 | 域名不存在           | 失败 | 原域名: 2016-10-23
+[11:19:26] bloomnote.im                             | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:19:26] biopulse.im                              | 域名不存在           | 失败 | 原域名: 2025-03-09
+[11:19:26] betteraicode.im                          | 域名不存在           | 失败 | 原域名: 2025-03-02
+[11:19:28] bee.im                                   | 域名不存在           | 失败 | 原域名: 2024-05-30
+[11:19:39] backgroundremove.im                      | 域名不存在           | 失败 | 原域名: 连接失败
+[11:19:42] boodle.im                                | 域名不存在           | 失败 | 原域名: 2018-05-17
+[11:19:43] brighthire.im                            | 域名不存在           | 失败 | 原域名: 2019-04-24
+[11:19:46] businesswire.im                          | 域名不存在           | 失败 | 原域名: 1996-02-04
+[11:19:48] browserbase.im                           | 域名不存在           | 失败 | 原域名: 2002-08-13
+[11:19:48] bakuage.im                               | 域名不存在           | 失败 | 原域名: 2015-04-30
+[11:19:48] beeware.im                               | 域名不存在           | 失败 | 原域名: 2012-04-09
+[11:19:48] blogengine.im                            | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:19:48] buildmyresume.im                         | 域名不存在           | 失败 | 原域名: 连接失败
+[11:19:49] bamboorose.im                            | 域名不存在           | 失败 | 原域名: 2009-04-15
+[11:19:50] basketscore.im                           | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:19:51] balbee.im                                | 域名不存在           | 失败 | 原域名: 2024-01-20
+[11:19:53] bitguide.im                              | 域名不存在           | 失败 | 原域名: 连接失败
+[11:19:55] blackdesertonline.im                     | 域名不存在           | 失败 | 原域名: 2014-11-30
+[11:19:56] bettermode.im                            | 域名不存在           | 失败 | 原域名: 2007-04-06
+[11:20:00] buildahustle.im                          | 域名不存在           | 失败 | 原域名: 2023-01-27
+[11:20:01] borgbase.im                              | 域名不存在           | 失败 | 原域名: 2018-09-24
+[11:20:02] bestsatscore.im                          | 域名不存在           | 失败 | 原域名: 2025-02-08
+[11:20:07] bestchange.im                            | 域名不存在           | 失败 | 原域名: 1997-06-02
+[11:20:08] bangle.im                                | 域名不存在           | 失败 | 原域名: 连接失败
+[11:20:11] borderline.im                            | 域名不存在           | 失败 | 原域名: 2017-02-18
+[11:20:17] buckle.im                                | 域名不存在           | 失败 | 原域名: 2024-03-23
+[11:20:18] byteignite.im                            | 域名不存在           | 失败 | 原域名: 2015-08-04
+[11:20:21] besavee.im                               | 域名不存在           | 失败 | 原域名: 2022-09-14
+[11:20:21] bookmarkee.im                            | 域名不存在           | 失败 | 原域名: 2011-12-24
+[11:20:21] bodygee.im                               | 域名不存在           | 失败 | 原域名: 2015-04-28
+[11:20:22] bluenotesoftware.im                      | 域名不存在           | 失败 | 原域名: 2010-12-20
+[11:20:22] betfame.im                               | 域名不存在           | 失败 | 原域名: 2012-05-24
+[11:20:23] birdofknowledge.im                       | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:20:25] browser-use.im                           | 域名不存在           | 失败 | 原域名: 2024-11-11
+[11:20:26] benefitresource.im                       | 域名不存在           | 失败 | 原域名: 1997-07-15
+[11:20:26] buymeapie.im                             | 域名不存在           | 失败 | 原域名: 2011-03-25
+[11:20:27] bitcoinexchangeguide.im                  | 域名不存在           | 失败 | 原域名: 2014-03-13
+[11:20:27] bestpriceroofrestorationadelaide.im      | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:20:32] browserframe.im                          | 域名不存在           | 失败 | 原域名: 2016-10-25
+[11:20:32] backgammon-live.im                       | 域名不存在           | 失败 | 原域名: 2018-03-25
+[11:20:33] bitz-online.im                           | 域名不存在           | 失败 | 原域名: 2025-03-04
+[11:20:33] bestconsignmentshopsoftware.im           | 域名不存在           | 失败 | 原域名: 2001-03-16
+[11:20:33] bizbooksadvice.im                        | 域名不存在           | 失败 | 原域名: 2023-02-01
+[11:20:33] bebee.im                                 | 域名不存在           | 失败 | 原域名: 2003-04-10
+[11:20:33] bytesroute.im                            | 域名不存在           | 失败 | 原域名: 2019-05-15
+[11:20:37] babycouponsfree.im                       | 域名不存在           | 失败 | 原域名: 2025-03-29
+[11:20:37] bytephase.im                             | 域名不存在           | 失败 | 原域名: 2016-04-24
+[11:20:37] bunge.im                                 | 域名不存在           | 失败 | 原域名: 1996-05-31
+[11:20:37] bayz102-danube.im                        | 域名不存在           | 失败 | 原域名: 2025-03-26
+[11:20:38] brainspate.im                            | 域名不存在           | 失败 | 原域名: 2019-04-26
+[11:20:38] bloomrostercare.im                       | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:20:39] bontonfurniture.im                       | 域名不存在           | 失败 | 原域名: 2008-10-15
+[11:20:39] beeancoffee.im                           | 域名不存在           | 失败 | 原域名: 2023-07-03
+[11:20:39] bitvare.im                               | 域名不存在           | 失败 | 原域名: 2019-01-22
+[11:20:40] bestprolandscape.im                      | 域名不存在           | 失败 | 原域名: 2021-10-30
+[11:20:40] boostconcrete.im                         | 域名不存在           | 失败 | 原域名: 2022-02-10
+[11:20:41] bestastrologerinpune.im                  | 域名不存在           | 失败 | 原域名: 2024-03-14
+[11:20:41] bremertontreecare.im                     | 域名不存在           | 失败 | 原域名: 2025-03-15
+[11:20:42] bizmartcommerce.im                       | 域名不存在           | 失败 | 原域名: 2021-05-14
+[11:20:42] bestvetcare.im                           | 域名不存在           | 失败 | 原域名: 2001-05-20
+[11:20:49] biziblaze.im                             | 域名不存在           | 失败 | 原域名: 2018-11-02
+[11:20:52] ballmorselowe.im                         | 域名不存在           | 失败 | 原域名: 2017-03-13
+[11:20:52] boostmygrade.im                          | 域名不存在           | 失败 | 原域名: 2012-11-07
+[11:20:54] blazephone.im                            | 域名不存在           | 失败 | 原域名: 2025-04-30
+[11:20:55] bscoachingcentre.im                      | 域名不存在           | 失败 | 原域名: 2024-04-01
+[11:20:57] backlinkrise.im                          | 域名不存在           | 失败 | 原域名: 2025-03-25
+[11:20:58] b9game.im                                | 域名不存在           | 失败 | 原域名: 连接失败
+[11:21:00] blackstonelimousine.im                   | 域名不存在           | 失败 | 原域名: 2023-12-23
+[11:21:00] bestasphaltplusconcrete.im               | 域名不存在           | 失败 | 原域名: 2024-11-21
+[11:21:01] bdggame.im                               | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:21:01] brytsoftware.im                          | 域名不存在           | 失败 | 原域名: 2016-05-31
+[11:21:06] bagfillingmachine.im                     | 域名不存在           | 失败 | 原域名: 2024-01-29
+[11:21:10] bottleneckcalculatoronline.im            | 域名不存在           | 失败 | 原域名: 2025-05-20
+[11:21:12] buildhighline.im                         | 域名不存在           | 失败 | 原域名: 2019-06-05
+[11:21:19] bigapplepestcontrolandtermite.im         | 域名不存在           | 失败 | 原域名: 2024-08-07
+[11:21:19] bestcashforcarsbrisbane.im               | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:21:20] bsquaree.im                              | 域名不存在           | 失败 | 原域名: 2024-03-19
+[11:21:22] bebcare.im                               | 域名不存在           | 失败 | 原域名: 2018-06-04
+[11:21:22] brickwoodmortgage.im                     | 域名不存在           | 失败 | 原域名: 2005-09-19
+[11:21:23] belowinvoice.im                          | 域名不存在           | 失败 | 原域名: 1998-01-08
+[11:21:24] bombitonline.im                          | 域名不存在           | 失败 | 原域名: 2025-09-13
+[11:21:26] bloodmoneygame.im                        | 域名不存在           | 失败 | 原域名: 连接失败
+[11:21:26] boukmortgage.im                          | 域名不存在           | 失败 | 原域名: 2024-08-10
+[11:21:27] barie.im                                 | 域名不存在           | 失败 | 原域名: 2025-04-10
+[11:21:28] bratgenerate.im                          | 域名不存在           | 失败 | 原域名: 2025-06-13
+[11:21:28] brainrotmerge.im                         | 域名不存在           | 失败 | 原域名: 2025-05-10
+[11:21:32] badfriendstore.im                        | 域名不存在           | 失败 | 原域名: 2024-08-06
+[11:21:34] boardcycle.im                            | 域名不存在           | 失败 | 原域名: 2016-11-01
+[11:21:34] belikenative.im                          | 域名不存在           | 失败 | 原域名: 2024-08-01
+[11:21:35] baseballbrosgame.im                      | 域名不存在           | 失败 | 原域名: 2025-03-20
+[11:21:37] beingaddictive.im                        | 域名不存在           | 失败 | 原域名: 2018-12-22
+[11:21:38] blurimage.im                             | 域名不存在           | 失败 | 原域名: 2025-07-08
+[11:21:44] brainrotgame.im                          | 域名不存在           | 失败 | 原域名: 2025-05-05
+[11:21:48] badparentingame.im                       | 域名不存在           | 失败 | 原域名: 2024-11-27
+[11:21:50] buytilesandmore.im                       | 域名不存在           | 失败 | 原域名: 2018-02-20
+[11:21:50] briteside.im                             | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:21:52] bookwritinglane.im                       | 域名不存在           | 失败 | 原域名: 2020-12-02
+[11:21:52] banglarsare.im                           | 域名不存在           | 失败 | 原域名: 2013-08-18
+[11:21:53] basketballstars-game.im                  | 域名不存在           | 失败 | 原域名: 连接失败
+[11:21:53] brewhacoffeehouse.im                     | 域名不存在           | 失败 | 原域名: 2008-02-05
+[11:21:54] bullettime.im                            | 域名不存在           | 失败 | 原域名: 2025-07-13
+[11:21:55] bambinidaycare.im                        | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:21:55] bestastrologerinmangalore.im             | 域名不存在           | 失败 | 原域名: 2020-08-05
+[11:21:56] birlamanjripune.im                       | 域名不存在           | 失败 | 原域名: 2024-06-24
+[11:22:01] bellabralingerie.im                      | 域名不存在           | 失败 | 原域名: 2025-05-27
+[11:22:01] bestinadelaide.im                        | 域名不存在           | 失败 | 原域名: 2021-07-03
+[11:22:01] binomialtree.im                          | 域名不存在           | 失败 | 原域名: 2024-03-02
+[11:22:06] bestastrologerinmysore.im                | 域名不存在           | 失败 | 原域名: 2024-02-09
+[11:22:07] bullet-time.im                           | 域名不存在           | 失败 | 原域名: 2025-07-01
+[11:22:12] badparentingame.im                       | 域名不存在           | 失败 | 原域名: 连接失败
+[11:22:16] bloggingpalace.im                        | 域名不存在           | 失败 | 原域名: 2019-11-19
+[11:22:16] bizsage.im                               | 域名不存在           | 失败 | 原域名: 连接失败
+[11:22:17] braojosinsurance.im                      | 域名不存在           | 失败 | 原域名: 2017-03-23
+[11:22:21] body-as-home.im                          | 域名不存在           | 失败 | 原域名: 2023-03-07
+[11:22:24] budgetpetcare.im                         | 域名不存在           | 失败 | 原域名: 2008-10-22
+[11:22:34] bitlife-free.im                          | 域名不存在           | 失败 | 原域名: 连接失败
+[11:22:34] beautifulpuzzle.im                       | 域名不存在           | 失败 | 原域名: 2024-12-02
+[11:22:34] blood-money-game.im                      | 域名不存在           | 失败 | 原域名: 2025-09-11
+[11:22:36] bullseye.im                              | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:22:36] bitegenie.im                             | 域名不存在           | 失败 | 原域名: 2025-07-02
+[11:22:40] bbqhouse.im                              | 域名不存在           | 失败 | 原域名: 2021-11-18
+[11:22:42] bullettime.im                            | 域名不存在           | 失败 | 原域名: 2025-08-13
+[11:22:43] blurimageonline.im                       | 域名不存在           | 失败 | 原域名: 2025-07-09
+[11:22:51] blogsubmissionsite.im                    | 域名不存在           | 失败 | 原域名: 2023-02-09
+[11:22:53] booksontime.im                           | 域名不存在           | 失败 | 原域名: 2024-06-20
+[11:22:55] betufc-online.im                         | 域名不存在           | 失败 | 原域名: 2025-08-07
+[11:22:56] bellehome.im                             | 域名不存在           | 失败 | 原域名: 2004-09-09
+[11:22:56] belle-regali-naturale.im                 | 域名不存在           | 失败 | 原域名: 2020-03-20
+[11:22:56] bjogo-online.im                          | 域名不存在           | 失败 | 原域名: 2025-08-14
+[11:22:57] beaverpointlodge.im                      | 域名不存在           | 失败 | 原域名: 2023-08-09
+[11:22:57] bayareasrhomecare.im                     | 域名不存在           | 失败 | 原域名: 2024-12-19
+[11:22:59] brrbet-online.im                         | 域名不存在           | 失败 | 原域名: 2025-04-25
+[11:22:59] bluedotme.im                             | 域名不存在           | 失败 | 原域名: 2022-03-28
+[11:22:59] britcouae.im                             | 域名不存在           | 失败 | 原域名: 2017-02-07
+[11:22:59] builtfree.im                             | 域名不存在           | 失败 | 原域名: 2004-04-26
+[11:23:00] blogstrove.im                            | 域名不存在           | 失败 | 原域名: 2023-02-27
+[11:23:01] basketrandomfree.im                      | 域名不存在           | 失败 | 原域名: 2025-10-11
+[11:23:03] battleofthebulgegame.im                  | 域名不存在           | 失败 | 原域名: 2025-04-13
+[11:23:04] bunele-maniere.im                        | 域名不存在           | 失败 | 原域名: 2025-10-23
+[11:23:04] bulkimageresize.im                       | 域名不存在           | 失败 | 原域名: 2023-08-12
+[11:23:05] bbname.im                                | 域名不存在           | 失败 | 原域名: 2024-10-21
+[11:23:07] batesoffice.im                           | 域名不存在           | 失败 | 原域名: 2003-11-10
+[11:23:11] bedokrise.im                             | 域名不存在           | 失败 | 原域名: 2025-11-30
+[11:23:11] binance.im                               | 域名不存在           | 失败 | 原域名: 2017-04-01
+[11:23:11] barnesandnoble.im                        | 域名不存在           | 失败 | 原域名: 1995-08-10
+[11:23:11] biospace.im                              | 域名不存在           | 失败 | 原域名: 1995-01-31
+[11:23:11] betterimage.im                           | 域名不存在           | 失败 | 原域名: 2025-11-19
+[11:23:12] brwin-online.im                          | 域名不存在           | 失败 | 原域名: 2025-08-11
+[11:23:13] bestagrolife.im                          | 域名不存在           | 失败 | 原域名: 2019-10-21
+[11:23:13] blacklimoride.im                         | 域名不存在           | 失败 | 原域名: 2024-05-09
+[11:23:14] bollywoodboxoffice.im                    | 域名不存在           | 失败 | 原域名: 2024-03-15
+[11:23:14] businessinitiative.im                    | 域名不存在           | 失败 | 原域名: 2017-09-14
+[11:23:15] bookmark-template.im                     | 域名不存在           | 失败 | 原域名: 2017-05-10
+[11:23:15] boxgenie.im                              | 域名不存在           | 失败 | 原域名: 2017-02-11
+[11:23:16] blackessentialshoodie.im                 | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:16] bluestonemelbourne.im                    | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:17] bookmarkingfree.im                       | 域名不存在           | 失败 | 原域名: 2021-11-15
+[11:23:17] bankofoakridge.im                        | 域名不存在           | 失败 | 原域名: 2015-06-24
+[11:23:18] birdeye.im                               | 域名不存在           | 失败 | 原域名: 1998-09-09
+[11:23:18] bhulekhonline.im                         | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:18] begambleaware.im                         | 域名不存在           | 失败 | 原域名: 2016-04-07
+[11:23:19] brighthire.im                            | 域名不存在           | 失败 | 原域名: 2006-01-06
+[11:23:20] buenote.im                               | 域名不存在           | 失败 | 原域名: 2018-12-30
+[11:23:21] bloomnote.im                             | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:21] blissfulgardenscare.im                   | 域名不存在           | 失败 | 原域名: 2020-02-10
+[11:23:22] bristoltaxionline.im                     | 域名不存在           | 失败 | 原域名: 2017-11-14
+[11:23:23] biopulse.im                              | 域名不存在           | 失败 | 原域名: 2025-03-09
+[11:23:23] bee.im                                   | 域名不存在           | 失败 | 原域名: 2024-05-30
+[11:23:25] bisibyte.im                              | 域名不存在           | 失败 | 原域名: 2023-02-10
+[11:23:25] bestredirservsafe.im                     | 域名不存在           | 失败 | 原域名: 2018-06-27
+[11:23:26] boldvoice.im                             | 域名不存在           | 失败 | 原域名: 2006-05-24
+[11:23:27] bettermode.im                            | 域名不存在           | 失败 | 原域名: 2007-04-06
+[11:23:27] burnsville.im                            | 域名不存在           | 失败 | 原域名: 1997-05-29
+[11:23:27] bestgrouplife.im                         | 域名不存在           | 失败 | 原域名: 2020-05-07
+[11:23:28] bulletinbee.im                           | 域名不存在           | 失败 | 原域名: 2025-08-18
+[11:23:28] balbee.im                                | 域名不存在           | 失败 | 原域名: 2024-01-20
+[11:23:29] booksmerge.im                            | 域名不存在           | 失败 | 原域名: 2025-09-25
+[11:23:30] blaze.im                                 | 域名不存在           | 失败 | 原域名: 2025-04-24
+[11:23:30] botsquare.im                             | 域名不存在           | 失败 | 原域名: 2023-04-10
+[11:23:32] blaze.im                                 | 域名不存在           | 失败 | 原域名: 2021-11-03
+[11:23:33] booktranslate.im                         | 域名不存在           | 失败 | 原域名: 2025-05-12
+[11:23:34] bookaroozie.im                           | 域名不存在           | 失败 | 原域名: 2025-04-08
+[11:23:35] bestsatscore.im                          | 域名不存在           | 失败 | 原域名: 2025-02-08
+[11:23:35] bible.im                                 | 域名不存在           | 失败 | 原域名: 2017-12-16
+[11:23:36] ballotface.im                            | 域名不存在           | 失败 | 原域名: 2024-11-05
+[11:23:37] bidsense.im                              | 域名不存在           | 失败 | 原域名: 2023-08-22
+[11:23:38] brainrot-game.im                         | 域名不存在           | 失败 | 原域名: 连接失败
+[11:23:38] businessmachine.im                       | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:39] baseplate.im                             | 域名不存在           | 失败 | 原域名: 2023-03-04
+[11:23:39] bridge.im                                | 域名不存在           | 失败 | 原域名: 2018-03-09
+[11:23:39] businesswire.im                          | 域名不存在           | 失败 | 原域名: 1996-02-04
+[11:23:45] bannergate.im                            | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:48] backgroundremove.im                      | 域名不存在           | 失败 | 原域名: 连接失败
+[11:23:51] bazaarvoice.im                           | 域名不存在           | 失败 | 原域名: 2005-04-20
+[11:23:53] bestcase.im                              | 域名不存在           | 失败 | 原域名: 2023-01-07
+[11:23:54] bedtimefable.im                          | 域名不存在           | 失败 | 原域名: 2024-05-03
+[11:23:56] bellaire.im                              | 域名不存在           | 失败 | 原域名: 2025-02-26
+[11:23:56] beautifyprofile.im                       | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:23:56] bustle.im                                | 域名不存在           | 失败 | 原域名: 2002-10-07
+[11:23:56] biocube.im                               | 域名不存在           | 失败 | 原域名: 2019-03-08
+[11:23:57] bestcrmsoftware.im                       | 域名不存在           | 失败 | 原域名: 2014-02-03
+[11:23:57] bange.im                                 | 域名不存在           | 失败 | 原域名: 连接失败
+[11:23:57] booknote.im                              | 域名不存在           | 失败 | 原域名: 2023-11-05
+[11:23:59] bookslice.im                             | 域名不存在           | 失败 | 原域名: 2024-05-20
+[11:23:59] balise.im                                | 域名不存在           | 失败 | 原域名: 连接失败
+[11:24:00] breeze.im                                | 域名不存在           | 失败 | 原域名: 2017-12-16
+[11:24:00] brighthire.im                            | 域名不存在           | 失败 | 原域名: 2006-01-06
+[11:24:00] bracketwise.im                           | 域名不存在           | 失败 | 原域名: 2023-03-13
+[11:24:01] bookbyanyone.im                          | 域名不存在           | 失败 | 原域名: 2023-09-06
+[11:24:01] brieflane.im                             | 域名不存在           | 失败 | 原域名: 2024-09-21
+[11:24:01] builditforme.im                          | 域名不存在           | 失败 | 原域名: 2023-05-16
+[11:24:01] brickifyme.im                            | 域名不存在           | 失败 | 原域名: 2023-12-03
+[11:24:02] bute.im                                  | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:24:02] berkine.im                               | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:24:05] byeblankpage.im                          | 域名不存在           | 失败 | 原域名: 域名不存在
+[11:24:06] briskwrite.im                            | 域名不存在           | 失败 | 原域名: 2024-03-11
+[11:24:08] bereceptive.im                           | 域名不存在           | 失败 | 原域名: 2024-01-23
+[11:24:08] bet88ze.im                               | 域名不存在           | 失败 | 原域名: 2025-06-02
+[11:24:09] brrrwrite.im                             | 域名不存在           | 失败 | 原域名: 2024-01-10
+[11:24:11] browserbase.im                           | 域名不存在           | 失败 | 原域名: 2002-08-13
+[11:24:23] bgbye.im                                 | 域名不存在           | 失败 | 原域名: 2025-12-11
+[11:24:23] blockode.im                              | 域名不存在           | 失败 | 原域名: 连接失败
+
+--- 查询完成 - 耗时 311.0秒 ---
+
+--- 重试 240 个失败域名 ---
+[11:24:23] bisibyte.im                              | 域名不存在           | 重试失败
+[11:24:23] bosku777game.im                          | 域名不存在           | 重试失败
+[11:24:23] bee.im                                   | 域名不存在           | 重试失败
+[11:24:23] behave.im                                | 域名不存在           | 重试失败
+[11:24:23] bamboorose.im                            | 域名不存在           | 重试失败
+[11:24:23] backgroundremove.im                      | 域名不存在           | 重试失败
+[11:24:23] bestproappliance.im                      | 域名不存在           | 重试失败
+[11:24:23] boilercode.im                            | 域名不存在           | 重试失败
+[11:24:23] bibliaonline.im                          | 域名不存在           | 重试失败
+[11:24:23] biocube.im                               | 域名不存在           | 重试失败
+[11:24:23] booktranslate.im                         | 域名不存在           | 重试失败
+[11:24:23] batiksingapore.im                        | 域名不存在           | 重试失败
+[11:24:23] binance.im                               | 域名不存在           | 重试失败
+[11:24:23] betteraicode.im                          | 域名不存在           | 重试失败
+[11:24:23] bridge.im                                | 域名不存在           | 重试失败
+[11:24:23] bootstrapmade.im                         | 域名不存在           | 重试失败
+[11:24:23] buymeacoffee.im                          | 域名不存在           | 重试失败
+[11:24:23] browserbase.im                           | 域名不存在           | 重试失败
+[11:24:23] blaze.im                                 | 域名不存在           | 重试失败
+[11:24:24] bakuage.im                               | 域名不存在           | 重试失败
+[11:24:24] bloomnote.im                             | 域名不存在           | 重试失败
+[11:24:24] browser-use.im                           | 域名不存在           | 重试失败
+[11:24:24] bestcase.im                              | 域名不存在           | 重试失败
+[11:24:24] biopulse.im                              | 域名不存在           | 重试失败
+[11:24:24] bettermode.im                            | 域名不存在           | 重试失败
+[11:24:24] balbee.im                                | 域名不存在           | 重试失败
+[11:24:24] bestsatscore.im                          | 域名不存在           | 重试失败
+[11:24:24] buildmyresume.im                         | 域名不存在           | 重试失败
+[11:24:24] bitguide.im                              | 域名不存在           | 重试失败
+[11:24:24] businesswire.im                          | 域名不存在           | 重试失败
+[11:24:24] boodle.im                                | 域名不存在           | 重试失败
+[11:24:24] beeware.im                               | 域名不存在           | 重试失败
+[11:24:24] buenote.im                               | 域名不存在           | 重试失败
+[11:24:24] blackdesertonline.im                     | 域名不存在           | 重试失败
+[11:24:24] bookmarkee.im                            | 域名不存在           | 重试失败
+[11:24:24] basketscore.im                           | 域名不存在           | 重试失败
+[11:24:24] blaze.im                                 | 域名不存在           | 重试失败
+[11:24:24] blogengine.im                            | 域名不存在           | 重试失败
+[11:24:24] buymeapie.im                             | 域名不存在           | 重试失败
+[11:24:25] bestchange.im                            | 域名不存在           | 重试失败
+[11:24:25] buckle.im                                | 域名不存在           | 重试失败
+[11:24:25] bluenotesoftware.im                      | 域名不存在           | 重试失败
+[11:24:25] bebee.im                                 | 域名不存在           | 重试失败
+[11:24:25] betfame.im                               | 域名不存在           | 重试失败
+[11:24:25] backgammon-live.im                       | 域名不存在           | 重试失败
+[11:24:25] bytephase.im                             | 域名不存在           | 重试失败
+[11:24:25] byteignite.im                            | 域名不存在           | 重试失败
+[11:24:26] bangle.im                                | 域名不存在           | 重试失败
+[11:24:31] brighthire.im                            | 域名不存在           | 重试失败
+[11:24:35] besavee.im                               | 域名不存在           | 重试失败
+[11:24:35] benefitresource.im                       | 域名不存在           | 重试失败
+[11:24:35] bestconsignmentshopsoftware.im           | 域名不存在           | 重试失败
+[11:24:35] bodygee.im                               | 域名不存在           | 重试失败
+[11:24:35] bunge.im                                 | 域名不存在           | 重试失败
+[11:24:36] bizbooksadvice.im                        | 域名不存在           | 重试失败
+[11:24:36] bestpriceroofrestorationadelaide.im      | 域名不存在           | 重试失败
+[11:24:36] browserframe.im                          | 域名不存在           | 重试失败
+[11:24:36] buildahustle.im                          | 域名不存在           | 重试失败
+[11:24:36] babycouponsfree.im                       | 域名不存在           | 重试失败
+[11:24:36] brainspate.im                            | 域名不存在           | 重试失败
+[11:24:36] bytesroute.im                            | 域名不存在           | 重试失败
+[11:24:36] borgbase.im                              | 域名不存在           | 重试失败
+[11:24:36] browser-use.im                           | 域名不存在           | 重试失败
+[11:24:36] bestastrologerinpune.im                  | 域名不存在           | 重试失败
+[11:24:36] bayz102-danube.im                        | 域名不存在           | 重试失败
+[11:24:36] bitz-online.im                           | 域名不存在           | 重试失败
+[11:24:36] bitvare.im                               | 域名不存在           | 重试失败
+[11:24:37] bestasphaltplusconcrete.im               | 域名不存在           | 重试失败
+[11:24:37] bontonfurniture.im                       | 域名不存在           | 重试失败
+[11:24:37] bestprolandscape.im                      | 域名不存在           | 重试失败
+[11:24:37] bitcoinexchangeguide.im                  | 域名不存在           | 重试失败
+[11:24:37] b9game.im                                | 域名不存在           | 重试失败
+[11:24:37] bremertontreecare.im                     | 域名不存在           | 重试失败
+[11:24:37] ballmorselowe.im                         | 域名不存在           | 重试失败
+[11:24:37] bizmartcommerce.im                       | 域名不存在           | 重试失败
+[11:24:37] boostmygrade.im                          | 域名不存在           | 重试失败
+[11:24:37] beeancoffee.im                           | 域名不存在           | 重试失败
+[11:24:37] biziblaze.im                             | 域名不存在           | 重试失败
+[11:24:37] blazephone.im                            | 域名不存在           | 重试失败
+[11:24:37] bscoachingcentre.im                      | 域名不存在           | 重试失败
+[11:24:37] brytsoftware.im                          | 域名不存在           | 重试失败
+[11:24:47] birdofknowledge.im                       | HTTPSConnection | 重试失败
+[11:24:47] bloomrostercare.im                       | 域名不存在           | 重试失败
+[11:24:48] bestvetcare.im                           | 域名不存在           | 重试失败
+[11:24:48] brainrotgame.im                          | 域名不存在           | 重试失败
+[11:24:48] buildhighline.im                         | 域名不存在           | 重试失败
+[11:24:48] bigapplepestcontrolandtermite.im         | 域名不存在           | 重试失败
+[11:24:48] blackstonelimousine.im                   | 域名不存在           | 重试失败
+[11:24:48] boardcycle.im                            | 域名不存在           | 重试失败
+[11:24:48] bottleneckcalculatoronline.im            | 域名不存在           | 重试失败
+[11:24:48] boostconcrete.im                         | 域名不存在           | 重试失败
+[11:24:48] banglarsare.im                           | 域名不存在           | 重试失败
+[11:24:48] belowinvoice.im                          | 域名不存在           | 重试失败
+[11:24:48] buytilesandmore.im                       | 域名不存在           | 重试失败
+[11:24:48] bloodmoneygame.im                        | 域名不存在           | 重试失败
+[11:24:48] bdggame.im                               | 域名不存在           | 重试失败
+[11:24:48] belikenative.im                          | 域名不存在           | 重试失败
+[11:24:49] bestcashforcarsbrisbane.im               | 域名不存在           | 重试失败
+[11:24:49] brickwoodmortgage.im                     | 域名不存在           | 重试失败
+[11:24:49] bombitonline.im                          | 域名不存在           | 重试失败
+[11:24:49] bagfillingmachine.im                     | 域名不存在           | 重试失败
+[11:24:49] brainrotmerge.im                         | 域名不存在           | 重试失败
+[11:24:49] badfriendstore.im                        | 域名不存在           | 重试失败
+[11:24:49] barie.im                                 | 域名不存在           | 重试失败
+[11:24:49] bookwritinglane.im                       | 域名不存在           | 重试失败
+[11:24:49] bsquaree.im                              | 域名不存在           | 重试失败
+[11:24:49] bebcare.im                               | 域名不存在           | 重试失败
+[11:24:49] bratgenerate.im                          | 域名不存在           | 重试失败
+[11:24:49] basketballstars-game.im                  | 域名不存在           | 重试失败
+[11:24:49] bellabralingerie.im                      | 域名不存在           | 重试失败
+[11:24:49] body-as-home.im                          | 域名不存在           | 重试失败
+[11:24:49] bestastrologerinmysore.im                | 域名不存在           | 重试失败
+[11:24:49] blurimage.im                             | 域名不存在           | 重试失败
+[11:24:49] bloggingpalace.im                        | 域名不存在           | 重试失败
+[11:24:49] badparentingame.im                       | 域名不存在           | 重试失败
+[11:24:49] bestastrologerinmangalore.im             | 域名不存在           | 重试失败
+[11:24:49] brewhacoffeehouse.im                     | 域名不存在           | 重试失败
+[11:24:50] badparentingame.im                       | 域名不存在           | 重试失败
+[11:24:50] braojosinsurance.im                      | 域名不存在           | 重试失败
+[11:24:50] briteside.im                             | 域名不存在           | 重试失败
+[11:24:50] birlamanjripune.im                       | 域名不存在           | 重试失败
+[11:24:50] bitegenie.im                             | 域名不存在           | 重试失败
+[11:24:50] bullettime.im                            | 域名不存在           | 重试失败
+[11:24:50] boukmortgage.im                          | 域名不存在           | 重试失败
+[11:24:50] baseballbrosgame.im                      | 域名不存在           | 重试失败
+[11:24:50] budgetpetcare.im                         | 域名不存在           | 重试失败
+[11:24:50] backlinkrise.im                          | HTTPSConnection | 重试失败
+[11:24:50] bizsage.im                               | 域名不存在           | 重试失败
+[11:24:50] bestinadelaide.im                        | 域名不存在           | 重试失败
+[11:24:50] blogsubmissionsite.im                    | 域名不存在           | 重试失败
+[11:24:51] bullet-time.im                           | 域名不存在           | 重试失败
+[11:24:51] bbqhouse.im                              | 域名不存在           | 重试失败
+[11:24:51] bayareasrhomecare.im                     | 域名不存在           | 重试失败
+[11:24:51] beingaddictive.im                        | 域名不存在           | 重试失败
+[11:24:51] borderline.im                            | HTTPSConnection | 重试失败
+[11:24:51] belle-regali-naturale.im                 | 域名不存在           | 重试失败
+[11:25:01] blogstrove.im                            | 域名不存在           | 重试失败
+[11:25:01] bambinidaycare.im                        | 域名不存在           | 重试失败
+[11:25:01] bulkimageresize.im                       | 域名不存在           | 重试失败
+[11:25:02] builtfree.im                             | 域名不存在           | 重试失败
+[11:25:02] bellehome.im                             | 域名不存在           | 重试失败
+[11:25:02] bullettime.im                            | 域名不存在           | 重试失败
+[11:25:02] bitlife-free.im                          | 域名不存在           | 重试失败
+[11:25:02] bullseye.im                              | 域名不存在           | 重试失败
+[11:25:02] booksontime.im                           | 域名不存在           | 重试失败
+[11:25:02] betufc-online.im                         | 域名不存在           | 重试失败
+[11:25:02] beaverpointlodge.im                      | 域名不存在           | 重试失败
+[11:25:02] bluedotme.im                             | 域名不存在           | 重试失败
+[11:25:02] biospace.im                              | 域名不存在           | 重试失败
+[11:25:02] britcouae.im                             | 域名不存在           | 重试失败
+[11:25:02] brrbet-online.im                         | 域名不存在           | 重试失败
+[11:25:02] brwin-online.im                          | 域名不存在           | 重试失败
+[11:25:02] battleofthebulgegame.im                  | 域名不存在           | 重试失败
+[11:25:02] bbname.im                                | 域名不存在           | 重试失败
+[11:25:02] barnesandnoble.im                        | 域名不存在           | 重试失败
+[11:25:03] basketrandomfree.im                      | 域名不存在           | 重试失败
+[11:25:03] bjogo-online.im                          | 域名不存在           | 重试失败
+[11:25:03] batesoffice.im                           | 域名不存在           | 重试失败
+[11:25:03] bunele-maniere.im                        | 域名不存在           | 重试失败
+[11:25:03] binomialtree.im                          | 域名不存在           | 重试失败
+[11:25:03] bedokrise.im                             | 域名不存在           | 重试失败
+[11:25:03] beautifulpuzzle.im                       | 域名不存在           | 重试失败
+[11:25:03] bestagrolife.im                          | 域名不存在           | 重试失败
+[11:25:03] blacklimoride.im                         | 域名不存在           | 重试失败
+[11:25:03] bookmark-template.im                     | 域名不存在           | 重试失败
+[11:25:03] bollywoodboxoffice.im                    | 域名不存在           | 重试失败
+[11:25:03] brainrot-game.im                         | 域名不存在           | 重试失败
+[11:25:03] businessinitiative.im                    | 域名不存在           | 重试失败
+[11:25:03] birdeye.im                               | 域名不存在           | 重试失败
+[11:25:03] betterimage.im                           | 域名不存在           | 重试失败
+[11:25:03] boxgenie.im                              | 域名不存在           | 重试失败
+[11:25:03] binance.im                               | 域名不存在           | 重试失败
+[11:25:03] blissfulgardenscare.im                   | 域名不存在           | 重试失败
+[11:25:03] bestredirservsafe.im                     | 域名不存在           | 重试失败
+[11:25:03] blood-money-game.im                      | 域名不存在           | 重试失败
+[11:25:03] bookmarkingfree.im                       | 域名不存在           | 重试失败
+[11:25:03] bestgrouplife.im                         | 域名不存在           | 重试失败
+[11:25:03] blackessentialshoodie.im                 | 域名不存在           | 重试失败
+[11:25:05] blurimageonline.im                       | HTTPSConnection | 重试失败
+[11:25:10] bankofoakridge.im                        | 域名不存在           | 重试失败
+[11:25:14] burnsville.im                            | 域名不存在           | 重试失败
+[11:25:14] buenote.im                               | 域名不存在           | 重试失败
+[11:25:14] brighthire.im                            | 域名不存在           | 重试失败
+[11:25:14] bloomnote.im                             | 域名不存在           | 重试失败
+[11:25:14] biopulse.im                              | 域名不存在           | 重试失败
+[11:25:14] bee.im                                   | 域名不存在           | 重试失败
+[11:25:14] bluestonemelbourne.im                    | 域名不存在           | 重试失败
+[11:25:14] bettermode.im                            | 域名不存在           | 重试失败
+[11:25:14] bisibyte.im                              | 域名不存在           | 重试失败
+[11:25:14] backgroundremove.im                      | 域名不存在           | 重试失败
+[11:25:14] bulletinbee.im                           | 域名不存在           | 重试失败
+[11:25:14] boldvoice.im                             | 域名不存在           | 重试失败
+[11:25:15] blaze.im                                 | 域名不存在           | 重试失败
+[11:25:15] bristoltaxionline.im                     | 域名不存在           | 重试失败
+[11:25:15] bookaroozie.im                           | 域名不存在           | 重试失败
+[11:25:15] bestsatscore.im                          | 域名不存在           | 重试失败
+[11:25:15] botsquare.im                             | 域名不存在           | 重试失败
+[11:25:15] ballotface.im                            | 域名不存在           | 重试失败
+[11:25:15] booktranslate.im                         | 域名不存在           | 重试失败
+[11:25:15] blaze.im                                 | 域名不存在           | 重试失败
+[11:25:15] bange.im                                 | 域名不存在           | 重试失败
+[11:25:15] bible.im                                 | 域名不存在           | 重试失败
+[11:25:16] businessmachine.im                       | 域名不存在           | 重试失败
+[11:25:16] bidsense.im                              | 域名不存在           | 重试失败
+[11:25:16] balise.im                                | 域名不存在           | 重试失败
+[11:25:16] bannergate.im                            | 域名不存在           | 重试失败
+[11:25:16] bazaarvoice.im                           | 域名不存在           | 重试失败
+[11:25:17] baseplate.im                             | 域名不存在           | 重试失败
+[11:25:24] bustle.im                                | HTTPSConnection | 重试失败
+[11:25:24] begambleaware.im                         | HTTPSConnection | 重试失败
+[11:25:25] bereceptive.im                           | 域名不存在           | 重试失败
+[11:25:25] berkine.im                               | 域名不存在           | 重试失败
+[11:25:25] bestcase.im                              | 域名不存在           | 重试失败
+[11:25:25] bestcrmsoftware.im                       | 域名不存在           | 重试失败
+[11:25:25] bhulekhonline.im                         | HTTPSConnection | 重试失败
+[11:25:25] bgbye.im                                 | 域名不存在           | 重试失败
+[11:25:26] bookbyanyone.im                          | 域名不存在           | 重试失败
+[11:25:26] booknote.im                              | 域名不存在           | 重试失败
+[11:25:26] bookslice.im                             | 域名不存在           | 重试失败
+[11:25:26] bracketwise.im                           | 域名不存在           | 重试失败
+[11:25:26] businesswire.im                          | 域名不存在           | 重试失败
+[11:25:26] breeze.im                                | 域名不存在           | 重试失败
+[11:25:26] brickifyme.im                            | 域名不存在           | 重试失败
+[11:25:26] blockode.im                              | 域名不存在           | 重试失败
+[11:25:26] brieflane.im                             | 域名不存在           | 重试失败
+[11:25:26] booksmerge.im                            | HTTPSConnection | 重试失败
+[11:25:27] briskwrite.im                            | 域名不存在           | 重试失败
+[11:25:27] biocube.im                               | 域名不存在           | 重试失败
+[11:25:27] browserbase.im                           | 域名不存在           | 重试失败
+[11:25:27] brrrwrite.im                             | 域名不存在           | 重试失败
+[11:25:27] byeblankpage.im                          | 域名不存在           | 重试失败
+[11:25:27] balbee.im                                | 域名不存在           | 重试失败
+[11:25:27] bet88ze.im                               | 域名不存在           | 重试失败
+[11:25:27] builditforme.im                          | 域名不存在           | 重试失败
+[11:25:27] brighthire.im                            | 域名不存在           | 重试失败
+[11:25:27] beautifyprofile.im                       | 域名不存在           | 重试失败
+[11:25:27] bute.im                                  | 域名不存在           | 重试失败
+[11:25:28] bedtimefable.im                          | 域名不存在           | 重试失败
+[11:25:39] bridge.im                                | 域名不存在           | 重试失败
+[11:25:41] bellaire.im                              | 域名不存在           | 重试失败
